@@ -1,41 +1,7 @@
-=========================================
-= The PreHistory to BOFH / The BOFH FAQ =
-=========================================
+================
+= The BOFH FAQ =
+================
 
-
-This page was included from The BOFH Executive Relief Penultimate WWW Edition as it explains some background info on The BOFH. The BOFH FAQ is a signature file used by Simon Travaglia when replying to emails that are BOFH related.
-
-
-The Prehistory of B.O.F.H.
---------------------------
-
-Where it came from, How and Why
-
-I get people asking from time to time, so I may as well tell...
-
-Where it came from:
-
-So I was writing the Striped Irregular Bucket and I was in much the same situation as the poor operator I was writing about. I was bored shitless. So I thought I'd bash out a couple of lines about something, and where better to start than a place I knew. So I chunked out Striped Irregular Bucket, which was far less offensive than some of my previous posts. Unlike most of my other posts, I knew the area I was talking about. (Being bored in a Computer Room that is). Then I started getting mail from people, which was unusual in itself, and it didn't say that my library books were overdue and it wasn't from story-tellers who wanted to tell you why they needed more disk, connect time etc. I ignored most of this and went on with other writing, resurrecting BOFH (who was as yet pretty much unnamed) in Striped Irregular Bucket #5. Then I got more mail, so I thought I'd bash out a couple of BOFH articles. So I did, then ran out of material briefly, so I stopped. Then got some material, and started then stopped again. That was about BOFH #15, after a brief splurge into BSMFH. Etc etc. Then I went to Britian for a year and worked for Enterprise Oil PLC (good place, say Hi!) in London, bricking out 2 articles in that time. Along the way, Waikato kept my old account open, so I'd get maybe one mail message a week from someone who'd just read it for the first time. I still do, strangely enough. Anyway, so I got back home, took up a job as Analyst Programmer, kissed the Computer Room goodbye, and thought that would make a fitting end to the BOFH.
-
-To all the people who mailed me over 1993 or so and got no reply, sorry, but had to login from a Sun Sparc SLC via a modem to a machine which connected to a machine which let me login via a weird version of telnet to home in New Zealand.
-
-Anyway, that's the very end of it. I know I've said that a couple of times, but there you go, you can't trust an Operator. But you can trust an A/P - Trust me.
-
----------------------------------------------------------
-
-21-Mar-1994.
-Okay, so I lied.
-
-18-Nov-94
-Lied again..
-
-May->Jun-1995
-Still lying...
-December 1995
-No more lies - I guess I'll be writing them for a while. If you want up-to-date articles, you should be reading Datamation Magazines Web Site and/or Subscribing to "Network Week" magazine in London. Some of the episodes make it to both places, some now. Network Week sometimes also pens their own episodes.
-
-The BOFH FAQ
-------------
 
 ------------------------------------------------------------------------------
 Congratulations on sending me mail, it getting here, and you getting a reply!
@@ -182,6 +148,36 @@ to Usenet News.  You have received it because either:
               I haven't *EVER* received one.  It would be nice. (Hint Hint)
 
 
+=======================================================
+= Welcome to the latest, Smooooth BOFH FAQ as of Y2K1 =
+=======================================================
+
+
+STOP! LOOK! LISTEN!
+
+What can you do for me:
+Find Maxwell Cooter and buy him a beer. A real beer - A lager, not that sheep's piss in a keg he calls real ale. This is all I ask of you. You owe him, he got me writing bastards after I quit! You could also buy any of the old Network Week Team (before VNU bought them out and shut them down) a beer too, which would be nice as well. And don't buy Jane Oliver any spirits - That's just a mistake. Everyone knows. Don't let her convince you otherwise.
+
+Here's what I've been up to in reverse chrono order, which I usually hate.
+
+18-Oct-2007 Nothing to see here..
+
+31 Jul 2002 Still Updating, but not much. Heavy demands of work mean that I actually work for a living now, damn it all
+
+19 Apr 2001 Updating. LOOK for some changes in this site. FEEL the difference of the extra content. HEAR the kind words spoken by the readers. SMELL your PC on fire...
+
+14 Mar 2001 Update. Was writing for a place called bugblatter.org for my mate Maxwell, who you should have all bought a beer for by now. That closed down, and so the eight articles I wrote for them (called "Ruthless Tech Professionals") will probably be posted here some day, demand requiring. Plan9.org has just just just released the collected works to the year 2000. See them at www.plan9.org. Still writing for The Register, and was briefly reposted in PCPlus Mag, but that's ended now due to budgetary constraints. No harm, no foul. 
+
+6 Mar 2000 Tee-shirts are available from The Register.
+
+12 Jan 2000 Submitted my first article to the register today. And not a Y2k bug in evidence. Talk about storm in a teacup. JUST as I predicted, there were NO (that's ZERO) problems at my site. Not endkdf k##xff fklf*k! Axxxxxxx`x`f! dxxf``x`` ``xxd' d*vxxfv`' _d_xxf1`.
+
+21 Dec 1999 Look for me writing at www.theregister.co.uk , from Jan2K and for my archives at bofh.ntk.net. Thanks to James Cronin, et al at ntk.net for the hosting offer. Bonza.
+
+Righto! So, to recap: look both ways before crossing the street, and remember that Red, Yellow and Blue are often used to denote a PHASE wire.
+
+- Simon 
+
+
 ----------------------------------------------------------------------------
-The electronic rights of the original BOFH are owned by DATAMATION magazine.
-All other rights are retained by Simon Travaglia.
+Copyright © Simon Travaglia 2009
